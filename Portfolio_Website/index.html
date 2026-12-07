@@ -1,113 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Awele's Portfolio Website</title>
-    <link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Awele Chizim — AI/ML Engineer and Data Scientist exploring intelligent systems, predictive modelling and practical software." />
+  <meta name="theme-color" content="#f5f4ef" />
+  <title>Awele Chizim — AI/ML Engineer & Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <header>
-        <nav>
-            <h2 class="logo"><img src="images/logo.png" alt="Logo"/>Awele's Portfolio</h2>
-            <input type="checkbox" id="menu-toggle-checkbox">
-            <label for="menu-toggle-checkbox" class="menu-toggle-label">☰</label>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#projects">My Projects</a></li>
-                <li><a href="#contact">Contact Me</a></li>
-            </ul>
-        </nav>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Awele Chizim home"><span class="wordmark-mark">AC.</span><span>AWELE CHIZIM</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Let's connect <span>↗</span></a>
+      </nav>
     </header>
 
-    <section id="home" class="hero">
-        <h1>Hello, I'm <span>Awele Gabriela Chizim</span></h1>
-        <h4>Software Developer • AI & ML Engineer • Data Analyst</h4>
-        <a href="#projects" class="btn">View My Work</a>
-    </section>
-
-    <section id="about" class="about">
-        <div class="about-container">
-            <img src="images/profile_picture.jpg" alt="My Photo"/>
-            <h2>About Me</h2>
-            <div class="about-text">
-                <p>
-                    Hello there! 
-                    I am a passionate developer with experience in building responsive,
-                    user-friendly websites and applications. I also have experience in developing desktop applications
-                    and working as a project manager. I love planning, organization, solving problems
-                    and creating visually appealing digital solutions.
-                </p>
-                <p>
-                    My interests include software development, ML engineering, data analysis and problem solving.
-                </p>
-            </div>
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> AI / MACHINE LEARNING / DATA SCIENCE</div>
+          <h1>Turning complex data into <em>meaningful</em> solutions.</h1>
+          <p class="hero-intro">I'm Awele Chizim — a Computer Science graduate interested in building intelligent systems, exploring data and creating technology with real-world relevance.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="Awele_Chizim_CV.pdf" target="_blank" rel="noreferrer">View résumé <span>↗</span></a></div>
+          <div class="hero-meta"><span>LAGOS, NIGERIA</span><span>OPEN TO MEANINGFUL OPPORTUNITIES</span></div>
         </div>
-    </section>
+        <div class="hero-art" aria-label="Abstract geometric illustration representing data and intelligent systems">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-core"><span>AI</span><small>IN / OUT</small></div>
+          <span class="art-node node-a">DATA</span><span class="art-node node-b">CV</span><span class="art-node node-c">ML</span><span class="art-caption">CURIOUS BY DESIGN<br/>BUILT FOR IMPACT</span>
+        </div>
+        <div class="hero-bottomline"><span>SCROLL TO EXPLORE</span><span>01 — 05</span></div>
+      </section>
 
-    <section id="projects" class="projects">
-        <h2>My Projects</h2>
+      <section class="about section-wrap section-pad" id="about">
+        <div class="section-kicker">01 / A LITTLE ABOUT ME</div>
+        <div class="about-grid">
+          <div><h2>Curiosity first.<br/><span>Impact always.</span></h2></div>
+          <div class="about-body">
+            <p class="lead">I’m a Computer Science graduate with a strong interest in artificial intelligence, machine learning and data science.</p>
+            <p>I enjoy exploring how data and intelligent systems can help us understand complex problems and build solutions with meaningful real-world applications. My work spans machine learning, deep learning, computer vision and software development, with particular interests in data classification and predictive analytics.</p>
+            <p>I like working across the development process — from understanding a problem and exploring data to developing models and building applications that make technical solutions useful.</p>
+            <div class="education-note"><span class="mini-label">EDUCATION</span><div><strong>B.Sc. Computer Science · First Class</strong><small>Pan-Atlantic University · 4.97 / 5.00 CGPA</small></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="expertise section-wrap section-pad" id="expertise">
+        <div class="section-kicker">02 / AREAS OF INTEREST</div><div class="section-heading-row"><h2>What I work with.</h2><p>A growing toolkit shaped by research, experimentation and building.</p></div>
+        <div class="expertise-grid">
+          <article class="expertise-card"><span class="card-index">01</span><div class="expertise-icon">⌘</div><h3>Artificial Intelligence</h3><p>Developing and exploring intelligent systems that learn from data and support better decisions.</p><div class="tag-list"><span>Machine Learning</span><span>Deep Learning</span><span>Computer Vision</span><span>Model Explainability</span></div></article>
+          <article class="expertise-card"><span class="card-index">02</span><div class="expertise-icon">⌁</div><h3>Data Science</h3><p>Finding patterns, building predictive models and translating data into useful insights.</p><div class="tag-list"><span>Data Analysis</span><span>Predictive Modelling</span><span>Data Preparation</span><span>Evaluation</span></div></article>
+          <article class="expertise-card"><span class="card-index">03</span><div class="expertise-icon">⌘</div><h3>Software Engineering</h3><p>Turning ideas and technical workflows into accessible applications and dependable services.</p><div class="tag-list"><span>Python</span><span>FastAPI</span><span>React</span><span>Java</span><span>APIs</span></div></article>
+        </div>
+      </section>
+
+      <section class="work section-wrap section-pad" id="work">
+        <div class="section-kicker">03 / SELECTED WORK</div><div class="section-heading-row"><h2>Ideas into practice.</h2><p>A selection of research, experiments and products I've worked on.</p></div>
+        <div class="filter-row" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All work <span>06</span></button><button class="filter" data-filter="ai">AI & machine learning</button><button class="filter" data-filter="data">Data science</button><button class="filter" data-filter="software">Software</button></div>
         <div class="project-grid">
-            <a href="my_projects/project1.html" class="project-card">
-                <h3>ShiftSync CAG</h3>
-                <p>
-                    ShiftSync CAG is a modern desktop application designed to help companies efficiently 
-                    manage staff schedules, monitor attendance, and ensure accountability in the workplace.
-                </p>
-            </a>
-
-            <a href="my_projects/project2.html" class="project-card">
-                <h3>UniVerse</h3>
-                <p>
-                    UniVerse is an application that brings all aspects of life on campus together in 
-                    one place. It is tailored specifically to each university and to each individual.
-                </p>
-            </a>
-
-            <a href="my_projects/project3.html" class="project-card">
-                <h3>IDNAC Travels</h3>
-                <p>
-                    IDNAC Travels is a full-featured travel management system designed to handle everything a 
-                    traveler needs for vacations—flights, hotels, and bookings.
-                </p>
-            </a>
-            
-            <a href="my_projects/project4.html" class="project-card">
-                <h3>ToDo Planner</h3>
-                <p>
-                    ToDo Planner is a desktop application designed to help users manage their daily tasks, projects, 
-                    and deadlines in an intuitive and organized way.
-                </p>
-            </a>
-        </div>
-    </section>
-
-    <section id="contact" class="contact">
-        <h2>Get in Touch</h2>
-        <p class="contact-subtitle">I am currently available for new opportunities. Let's build something great together.</p>
-        
-        <div class="contact-links">
-            <a href="mailto:chizimawele@gmail.com" class="btn">Email Me Directly</a>
-            <a href="https://www.linkedin.com/in/chizimawele/" class="btn">Connect on LinkedIn</a>
-            <a href="http://github.com/AweleChizim" class="btn secondary-btn">Check out My GitHub</a>
-            <a href="Awele's_CV.pdf" download class="btn secondary-btn">Download My CV</a>
-        </div>
-        <div class="contact-details">
-            <div class="detail-item">
-                <h4>Home:</h4>
-                <p><a href="tel:+2348117413568">+234 811 741 3568</a></p>
+          <a class="project-card project-featured" data-category="ai" href="projects/aocdml.html">
+            <div class="project-visual visual-med">
+              <img src="assets/images/Aocdml1.png" alt="AOCDML application interface"/>
             </div>
-            <div class="detail-item">
-                <h4>Mobile:</h4>
-                <p><a href="tel:+2348130964906">+234 813 096 4906</a></p>
+            <div class="project-info">
+              <div class="project-topline">
+                <span>01 / HEALTHCARE AI / RESEARCH</span>
+                <span class="project-arrow">↗</span>
+              </div>
+              <h3>AOCDML</h3>
+              <p>Ultrasound-based machine learning research exploring ovarian cancer classification in the presence of comorbidities.</p>
+              <div class="project-tags"><span>Deep Learning</span><span>Computer Vision</span><span>Explainable AI</span></div>
             </div>
-        </div>
-    </section>
+          </a>
+          
+          <a class="project-card" data-category="software" href="projects/cdj.html">
+            <div class="project-visual visual-journal">
+              <img src="assets/images/Cdj1.png" alt="CDJ application interface"/>
+              <span class="visual-label"></span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>02 / PERSONAL PRODUCT / PWA</span><span class="project-arrow">↗</span></div>
+              <h3>Christian Daily Journal</h3>
+              <p>A progressive web app for gratitude notes, journaling and daily Bible verse prompts.</p>
+              <div class="project-tags"><span>React</span><span>Python</span><span>PWA</span></div>
+            </div>
+          </a>
+          
+          <a class="project-card" data-category="software" href="projects/shiftsync.html">
+            <div class="project-visual visual-shift">
+              <img src="assets/images/ShiftSync1.png" alt="ShiftSync application interface"/>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>03 / WORKFORCE MANAGEMENT</span><span class="project-arrow">↗</span></div>
+              <h3>ShiftSync CAG</h3>
+              <p>A desktop workforce management application for staff scheduling, attendance tracking and biometric clock-ins.</p>
+              <div class="project-tags"><span>Java</span><span>MySQL</span><span>Biometrics</span></div>
+            </div>
+          </a>
 
-    <footer>
-        <p>© 2025 Awele Gabriela Chizim. All rights reserved.</p>
-    </footer>
+          <a class="project-card" data-category="ai" href="projects/prenovaz.html">
+            <div class="project-visual visual-prenovaz">
+              <div class="pulse-ring"></div><span class="visual-code">RISK MODELLING</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>04 / MATERNAL HEALTH / AI</span><span class="project-arrow">↗</span></div>
+              <h3>Prenovaz</h3>
+              <p>A maternal health project exploring machine learning for preeclampsia assessment and future-risk estimation.</p>
+              <div class="project-tags"><span>Healthcare AI</span><span>Classification</span><span>Predictive ML</span></div>
+            </div>
+          </a>
+          
+          <a class="project-card" data-category="ai" href="projects/evoke.html">
+            <div class="project-visual visual-evoke">
+              <div class="evoke-shapes"><i></i><i></i><i></i></div>
+              <span class="visual-code">MOOD · CONTEXT · DISCOVERY</span>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>05 / RECOMMENDATION / PRODUCT</span><span class="project-arrow">↗</span></div>
+              <h3>Evoke</h3>
+              <p>A movie and music discovery concept exploring recommendations shaped by mood, context and personal taste.</p>
+              <div class="project-tags"><span>Recommendation Systems</span><span>Personalisation</span></div>
+            </div>
+          </a>
+
+          <a class="project-card" data-category="software" href="projects/universe.html">
+            <div class="project-visual visual-universe">
+              <img src="assets/images/Universe1.png" alt="UniVerse campus application interface"/>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><span>06 / CAMPUS EXPERIENCE / PROTOTYPE</span><span class="project-arrow">↗</span></div>
+              <h3>UniVerse</h3>
+              <p>A campus companion prototype bringing schedules, events, maps and student resources into one interface.</p>
+              <div class="project-tags"><span>React</span><span>UI Development</span><span>Product Design</span></div>
+            </div>
+          </a>
+        </div>
+        <p class="work-footnote">Project status is stated on each project page. Some projects are ongoing explorations rather than completed products.</p>
+      </section>
+
+      <section class="experience section-wrap section-pad" id="experience">
+        <div class="section-kicker">04 / EXPERIENCE</div><div class="section-heading-row"><h2>Where I've contributed.</h2><p>Experiences that have shaped how I approach technology and collaboration.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-date">JAN 2026 — PRESENT</div><div><h3>Talent Scout Intern <span>· Sourcing Sprints</span></h3><p>Source and evaluate candidates for US startups, matching technical and professional profiles against role requirements.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">JUL 2025 — SEP 2025</div><div><h3>Software Engineer Intern <span>· Postly</span></h3><p>Developed Flutter UI components for profile settings and integrated backend functionality for data retrieval and authentication.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">JUL 2024 — SEP 2024</div><div><h3>Back End Developer Intern <span>· My AI</span></h3><p>Wrote unit and end-to-end tests with Jest and helped identify and organise backend system components.</p></div></article>
+          <article class="timeline-item"><div class="timeline-date">AUG 2023 — OCT 2023</div><div><h3>Back End Developer & QA Intern <span>· My AI</span></h3><p>Developed authentication APIs and assessed application functionality through test cases and scenarios.</p></div></article>
+        </div>
+      </section>
+
+      <section class="contact section-wrap" id="contact">
+        <div class="section-kicker">05 / GET IN TOUCH</div>
+        <div class="contact-layout">
+          <div><h2>Have an interesting<br/><em>problem to solve?</em></h2><p>I'm always interested in thoughtful conversations, collaborative projects and opportunities to build useful things.</p></div>
+          <div class="contact-links"><a href="mailto:chizimawele@gmail.com">chizimawele@gmail.com <span>↗</span></a><a href="https://www.linkedin.com/in/chizimawele/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/AweleChizim" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="Awele_Chizim_CV.pdf" target="_blank" rel="noreferrer">Résumé <span>↗</span></a></div>
+        </div>
+        <div class="contact-bottom"><span>LAGOS, NIGERIA</span><span>LET'S MAKE SOMETHING THAT MATTERS.</span></div>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="#home"><span class="wordmark-mark">AC.</span><span>AWELE CHIZIM</span></a><span>© <span id="year">2026</span> Awele Chizim. Built with curiosity.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  </div>
 </body>
 </html>
